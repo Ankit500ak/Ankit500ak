@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="240" viewBox="0 0 590 240">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
+<rect width="590" height="240" rx="20" fill="url(#g)" stroke="#30363d"/>
+<rect width="6" height="240" rx="3" fill="#34d399"/>
+<circle cx="62" cy="52" r="26" fill="#34d399" fill-opacity=".15" stroke="#34d399" stroke-opacity=".5"/>
+<text x="62" y="62" text-anchor="middle" font-size="26">🛒</text>
+<text x="104" y="50" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#f8fafc">QuickKart</text>
+<text x="104" y="76" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="13" fill="#34d399">LIVE PRODUCT</text><text x="34" y="128" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#cbd5e1">Quick-commerce price comparison plus</text><text x="34" y="152" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#cbd5e1">multi-vendor marketplace, built and</text><text x="34" y="176" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#cbd5e1">deployed end-to-end.</text>
+<rect x="34" y="190" width="270" height="30" rx="15" fill="#ffffff" fill-opacity=".06" stroke="#30363d"/>
+<text x="50" y="210" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="13" fill="#a5b4fc">Next.js · FastAPI · PostgreSQL</text>
+</svg>

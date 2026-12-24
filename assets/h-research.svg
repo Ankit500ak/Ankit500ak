@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="84" viewBox="0 0 1200 84">
+<defs><linearGradient id="acc" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#e879f9"/></linearGradient></defs>
+<text x="4" y="38" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="15" font-weight="700" fill="#22d3ee">03</text>
+<text x="52" y="40" font-family="'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" fill="#f8fafc">Research &amp; Open Source</text>
+<text x="1196" y="38" text-anchor="end" font-family="'JetBrains Mono','Cascadia Code',Consolas,monospace" font-size="14" fill="#8b949e">preprints · not peer-reviewed</text>
+<rect x="4" y="58" width="1192" height="2" rx="1" fill="#30363d"/><rect x="4" y="58" width="180" height="2" rx="1" fill="url(#acc)"/>
+</svg>
