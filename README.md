@@ -51,10 +51,10 @@ I'm a full-stack developer working across **React, Node.js and Python**, with a 
 
 | Project | What it does | Stack |
 |:--|:--|:--|
-| **TrustRAG-Agent** | Multi-agent RAG that verifies claims against retrieved evidence and abstains when support is weak. Unsupported claims cut **100% → 58.7%** in held-out experiments. | Python · RAG · LLM Agents |
-| **QuickKart** | Full-stack marketplace with ordering flow, built and deployed end-to-end. | React · Node.js · PostgreSQL |
-| **Kokoro Studio** | AI story-to-video pipeline — generated stories voiced with local TTS. | React · Node.js · Gemini API |
-| **AnonChat Pro** | Anonymous real-time chat rooms with CI-verified builds. | TypeScript · WebSockets |
+| **TrustRAG-Agent** *(private)* | Multi-agent RAG that verifies claims against retrieved evidence and abstains when support is weak. Unsupported claims cut **100% → 58.7%** in held-out experiments. | Python · RAG · LLM Agents |
+| **[QuickKart](https://github.com/Ankit500ak/quickkart-bpower)** | Quick-commerce price comparison plus multi-vendor marketplace, built and deployed end-to-end. | Next.js · FastAPI · PostgreSQL |
+| **[Kokoro Studio](https://github.com/Ankit500ak/kokoro-studio)** | Local AI voice and video studio — story pipeline, Kokoro TTS, video rendering and YouTube upload. | Python · Kokoro TTS |
+| **[AnonChat Pro](https://github.com/Ankit500ak/anon-chat-pro)** | Anonymous 1-to-1 text chat — no signup, end-to-end encrypted, Tor-ready. | React · Node.js · WebSocket |
 
 ---
 
@@ -69,21 +69,6 @@ I'm a full-stack developer working across **React, Node.js and Python**, with a 
 ## Open Source
 
 4 merged PRs across official projects — including [cubrid #1300](https://github.com/cubrid-lab/pycubrid/pull/1300), [mcp-server #590](https://github.com/cubrid-lab/cubrid-mcp-server/pull/590) and [hachi #167](https://github.com/OpenGigantic/hachi/pull/167).
-
----
-
-## GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ankit500ak&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankit500ak&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Ankit500ak&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-</div>
 
 ---
 
