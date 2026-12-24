@@ -1,138 +1,96 @@
 <div align="center">
 
-<img src="./assets/hero.svg" alt="Ankit Pal - Full-stack x ML x Applied AI" width="100%"/>
+<img src="./assets/hero.svg" alt="Ankit Pal — Full-Stack Developer · Applied AI" width="100%"/>
 
 <br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Ankit500ak-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ankit500ak)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ankitpalbuilds-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ankitpalbuilds)
-[![LeetCode](https://img.shields.io/badge/LeetCode-ankit500ak-000000?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/ankit500ak/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-manga--portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white)](https://ankit500ak.github.io/manga-portfolio/)
-[![Resume](https://img.shields.io/badge/Resume-PDF-000000?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://ankit500ak.github.io/manga-portfolio/Ankit_Pal_Resume.pdf)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-58a6ff?style=for-the-badge&logo=githubpages&logoColor=white)](https://ankit500ak.github.io/manga-portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-ankitpalbuilds-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ankitpalbuilds)
+[![LeetCode](https://img.shields.io/badge/LeetCode-256%20Solved-ffa116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/ankit500ak/)
+[![Email](https://img.shields.io/badge/Email-Contact-3fb950?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ankit200211222@gmail.com)
 
-<br/>
+### I build full-stack products — and AI systems that check their own answers.
 
-<img src="./assets/parallax-character.gif" alt="Ankit Pal — manga-style portrait with a parallax drift effect" width="176" height="200"/>
-
-### ⚡ VOL. 01 — THE BUILDER ARC ⚡
-
-> *Every panel on this page is something I built, wrote or registered — and most of it you can check. This is the story so far.*
+**2026 B.Tech CSE (AI & ML) graduate · Fresher · Gurugram, India · Open to relocation · Available immediately**
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+---
 
-## 📖 CHAPTER 01 — THE HERO
+## About
 
-| Stat | Character File |
-|:--|:--|
-| **Name** | Ankit Pal |
-| **Class** | Full-Stack Developer · Applied AI (RAG, verification) |
-| **Guild** | B.Tech, CSE (AI & ML) — Dronacharya College of Engineering, Gurugram · Class of 2026 · CGPA 8.5 |
-| **Base** | Gurugram, India — open to relocation |
-| **Special Stat** | LeetCode **256+** problems solved |
-| **Status** | 🟢 **Available immediately** — actively seeking full-stack / SDE roles |
+I'm a full-stack developer working across **React, Node.js and Python**, with a research focus on **retrieval-augmented generation (RAG)** and answer verification. My flagship work, TrustRAG-Agent, asks a simple question: *can an AI system check whether its answer is actually supported by evidence — before showing it to the user?*
 
-> *Fighting style: build it, verify it, ship it. Anything I do twice gets automated.*
+- Led a team of **8 interns** building AI legal-tech
+- **4 merged open-source PRs** in official projects
+- **256 LeetCode** problems solved
+- Two research preprints (not peer-reviewed) and **5 registered software copyrights** in India
 
-- 🛡️ Latest build: [**TrustRAG-Agent**](https://ankit500ak.github.io/manga-portfolio/#research) — a multi-agent RAG framework that refuses to answer when the evidence is weak
-- 📥 [**Download my resume (PDF)**](https://ankit500ak.github.io/manga-portfolio/Ankit_Pal_Resume.pdf)
+---
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-## ⚔️ CHAPTER 02 — POWER LEVELS
-
-<img src="./assets/skills.svg" width="100%" alt="Skills: React, Next.js, TypeScript, Node, Django, FastAPI, Python, RAG, SQL, Docker, AWS"/>
-
-<details>
-<summary>Text version</summary>
-
-React · Next.js · TypeScript · Node · Django · FastAPI · Python · RAG · SQL · Docker · AWS
-
-</details>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-## 🗺️ CHAPTER 03 — QUEST LOG
-
-<img src="./assets/quest-log.svg" width="100%" alt="Experience: Young Thames, Logiedge, Ambrosia Botanicals, IISPPER"/>
-
-<details>
-<summary>Text version</summary>
-
-- **Young Thames, Noida** — Executive Assistant (Web); led a team of 8 interns · Sep–Nov 2026
-- **Logiedge, Gurugram** — Full-Stack Developer (MERN) · Feb–May 2026
-- **Ambrosia Botanicals, Gurugram** — Full-Stack Developer · Oct–Dec 2025
-- **IISPPER, Remote** — Full-Stack Developer Intern · Mar–Oct 2025
-
-</details>
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-## 🔥 CHAPTER 04 — SPECIAL MOVES
-
-| Panel | Project | What it does | Stack |
-|:--:|:--|:--|:--|
-| 🛡️ | [**TrustRAG-Agent**](https://ankit500ak.github.io/manga-portfolio/#research) | Multi-agent RAG that verifies before it answers — planner, hybrid retriever, verifier and cited generator with an audit log. Fabricated answers on unanswerable questions cut **100% → 74.0% → 58.7% held-out** across two verification gates (SQuAD v2). | Python, Multi-Agent RAG |
-| 🎬 | **Kokoro Studio** | AI story-to-video studio — **Gemini** generates the stories, locally-run **Kokoro TTS** voices them. Its pilot channel reached **150 subscribers in 5 weeks**, all organic. | React, Node.js, Gemini API, Kokoro TTS |
-| 🤖 | **Task-Logger Automation** | Personal AutoHotkey tool — screenshots my own screen at random intervals and logs the detected task to Google Sheets using a low-cost AI model. | AutoHotkey, Google Sheets, AI API |
-| 🧾 | **Auto-Format Print Module** | Reusable templates that turn any logistics stage into a one-click, print-ready PDF bill. Used across **28 workflow stages** at Logiedge. | MERN |
-| 🎙️ | **Voice-Controlled Automation** | Voice-driven Python assistant with **50+ OS-level operations**. Won the College Hackathon 2023. | Python |
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-## 🏆 CHAPTER 05 — HALL OF FAME
-
-| | Achievement |
-|:--:|:--|
-| 🥇 | **College Dev Champion ×3** — won the college development competition three consecutive years, incl. the College Hackathon 2023 (Dronacharya) |
-| 🥈 | **2nd Runner-Up**, IIT Jammu Bootcamp (real-time employee performance tracking) |
-| 🤖 | **Semi-finalist**, e-Yantra Robotics Competition, IIT Bombay — autonomous bot navigation with Dijkstra's algorithm |
-| 📈 | **All India Rank 15** (Slot 3), NCAT 2025 |
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-## 📚 CHAPTER 06 — SCROLLS & RELICS
-
-> *The research arc. One preprint is public with a DOI; the rest are manuscripts, and each is labelled as such.*
-
-- 📄 **Who Verifies the Verifier?** — reliability, bias and trust in LLM-as-a-Judge evaluation. Live preprint on Preprints.org (not peer-reviewed) · [DOI 10.20944/preprints202611.2489.v1](https://doi.org/10.20944/preprints202611.2489.v1)
-- 📄 **Agentic Retrieval-Augmented Generation** — preprint in IEEE conference format (not peer-reviewed, not published by IEEE); the basis of TrustRAG-Agent
-- 📄 Four more research manuscripts (2026, unpublished): *Model Collapse*, *Beyond Silicon*, *Why Agents Fail*, *Beyond the Prompt*
-- ©️ **5 software copyrights registered** (Copyright Office, India — software works, not patents): 4 as author (Project Zero, Code Weave, Paper Plus, ShadowMesh) and 1 co-owned (Athenaeum)
-- 🔀 Open source: [hachi PR #167](https://github.com/OpenGigantic/hachi/pull/167) **merged (27 Nov 2026)** — secret scan over the tracked file tree · [pycubrid PR #1300](https://github.com/cubrid-lab/pycubrid/pull/1300) **merged** · [cubrid-mcp-server PR #590](https://github.com/cubrid-lab/cubrid-mcp-server/pull/590) in review
-
-<img src="./assets/divider.svg" width="100%" alt=""/>
-
-## 📊 BATTLE STATS
+## Tech Stack
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ankit500ak&show_icons=true&hide_border=false&bg_color=000000&text_color=ffffff&title_color=ffffff&icon_color=ffffff&border_color=333333&include_all_commits=true&count_private=true" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankit500ak&layout=compact&bg_color=000000&text_color=ffffff&title_color=ffffff&border_color=333333" alt="Top languages"/>
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Ankit500ak&background=000000&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=aaaaaa&stroke=ffffff&border=333333" alt="GitHub streak"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Ankit500ak&bg_color=000000&color=ffffff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="100%"/>
-
-<br/>
-
-<img src="https://raw.githubusercontent.com/Ankit500ak/Ankit500ak/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" width="100%"/>
+![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61dafb)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092e20?style=for-the-badge&logo=django&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47a248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169e1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ed?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232f3e?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+---
 
-## 📬 FINAL CHAPTER — NEXT PAGE
+## Featured Projects
+
+| Project | What it does | Stack |
+|:--|:--|:--|
+| **TrustRAG-Agent** | Multi-agent RAG that verifies claims against retrieved evidence and abstains when support is weak. Unsupported claims cut **100% → 58.7%** in held-out experiments. | Python · RAG · LLM Agents |
+| **QuickKart** | Full-stack marketplace with ordering flow, built and deployed end-to-end. | React · Node.js · PostgreSQL |
+| **Kokoro Studio** | AI story-to-video pipeline — generated stories voiced with local TTS. | React · Node.js · Gemini API |
+| **AnonChat Pro** | Anonymous real-time chat rooms with CI-verified builds. | TypeScript · WebSockets |
+
+---
+
+## Research
+
+- **Who Verifies the Verifier?** — reliability and bias in LLM-as-a-Judge evaluation. Preprint (not peer-reviewed) · [DOI](https://doi.org/10.20944/preprints202611.2489.v1)
+- **Why Agents Fail** — failure modes in agentic systems. Preprint (not peer-reviewed) · [DOI](https://doi.org/10.20944/preprints202612.0317.v1)
+- **5 software copyrights** registered with the Copyright Office, India — 4 as author, 1 co-owned
+
+---
+
+## Open Source
+
+4 merged PRs across official projects — including [cubrid #1300](https://github.com/cubrid-lab/pycubrid/pull/1300), [mcp-server #590](https://github.com/cubrid-lab/cubrid-mcp-server/pull/590) and [hachi #167](https://github.com/OpenGigantic/hachi/pull/167).
+
+---
+
+## GitHub Stats
 
 <div align="center">
 
-**Got an idea, a bug, or a wild project? Let's put it on the next page.**
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Ankit500ak&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ankit500ak&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 
-<sub>**— TO BE CONTINUED —**</sub>
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Ankit500ak&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's build something that verifies itself.
+
+**Open to full-stack / SDE fresher roles — pan-India and remote.**
 
 </div>
